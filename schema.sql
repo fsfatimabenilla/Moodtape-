@@ -24,3 +24,4 @@ CREATE TABLE morceaux (
     FOREIGN KEY (id_playlist) REFERENCES playlist(id_playlist) ON DELETE CASCADE
 );
 
+alter TABLE playlist modify  mood VARCHAR(100) NOT NULL ;
