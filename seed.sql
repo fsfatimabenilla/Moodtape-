@@ -6,7 +6,7 @@ INSERT INTO playlist (nom, pseudo_creator, mood, publique_private) VALUES
 ('Gym motivation', 'amine', 'gym', TRUE);
 
 
-INSERT INTO morceaux,(title, artist, genre, duree_sec, annee_sortie, nombre_ecoute, id_playlist) VALUES
+INSERT INTO morceaux(title, artist, genre, duree_sec, annee_sortie, nombre_ecoute, id_playlist) VALUES
 
 ('baba mimoun', 'fahd benchamsi', 'Gnaoua', 300, 2001, 467, 1),
 ('let down', 'Radiohead', 'Electro', 490, 2017, 690, 1),
